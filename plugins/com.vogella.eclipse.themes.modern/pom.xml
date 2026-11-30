@@ -15,6 +15,10 @@
   <packaging>eclipse-plugin</packaging>
   <name>[bundle] vogella Themes, new CSS engine additions</name>
 
+  <properties>
+    <central.placeholder.phase>package</central.placeholder.phase>
+  </properties>
+
   <!-- Resolves against the newer CSS engine, see the modern target file -->
   <build>
     <plugins>
